@@ -1,1 +1,1 @@
-# ticher
+# teacher
